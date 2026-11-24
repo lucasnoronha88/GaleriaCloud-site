@@ -41,16 +41,34 @@
     @media(max-width:900px){.screens-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.device-main{left:calc(50% - 132px)}.device-albums{right:-5px}}
     @media(max-width:650px){.actual-gallery{min-height:380px;margin-top:0}.actual-gallery .showcase-orbit{width:340px;height:340px}.device-main{width:184px;height:392px;left:calc(50% - 112px);top:0}.device-albums{width:144px;height:296px;right:0;bottom:10px}.app-icon-float{width:60px;height:60px;left:0;top:25px}.screens-grid{display:grid;grid-auto-flow:column;grid-auto-columns:76%;grid-template-columns:none;overflow-x:auto;padding:0 3px 14px;scroll-snap-type:x mandatory}.screen-card{padding:11px}.screen-preview{min-height:255px}.screen-preview img{width:min(100%,185px)}.feature-art{margin-top:25px;border-radius:15px}}
 
+
+    .screens-section{padding:68px 0;background:#f7f9fc}.screens-section .section-head{margin-bottom:26px}
+    .screens-section .section-head h2{font-size:clamp(28px,3.6vw,39px)}
+    .screens-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:900px;margin:auto}
+    .screen-card{padding:11px;border-radius:18px;box-shadow:0 8px 24px rgba(32,54,88,.05)}
+    .screen-preview{min-height:0;padding:12px 10px 0;overflow:hidden}
+    .screen-preview img{width:min(100%,190px);height:auto;object-fit:contain}
+    .screen-copy{text-align:center;padding:11px 4px 4px}.screen-copy h3{font-size:13px;margin:0}
+    .test-clean{padding:65px 0 72px}
+    .test-clean .section-head{margin-bottom:24px}
+    .test-clean .section-head h2{font-size:clamp(28px,3.6vw,39px)}
+    .join-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:730px;margin:auto}
+    .join-step{display:flex;align-items:center;gap:13px;padding:17px;border:1px solid var(--line);border-radius:15px;background:#fff}
+    .join-step span{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border-radius:10px;background:#eff3ff;color:var(--blue);font-size:11px;font-weight:800}
+    .join-step strong{font-size:13px;line-height:1.35}
+    .join-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:21px}
+    @media(max-width:650px){.screens-section{padding:52px 0}.screens-grid{grid-auto-flow:column;grid-auto-columns:78%;grid-template-columns:none;overflow-x:auto;padding:0 3px 12px;scroll-snap-type:x mandatory}.screen-card{scroll-snap-align:start}.screen-preview img{width:min(100%,205px)}.join-steps{grid-template-columns:1fr}.test-clean{padding:52px 0 60px}}
+
   </style>
 </head>
 <body>
   <header class="shell topbar">
     <a class="brand" href="#inicio" aria-label="Galeria Cloud, início"><span class="brand-mark"><img src="assets/app-icon.png" alt=""></span>Galeria Cloud</a>
-    <nav class="nav" aria-label="Navegação principal"><a href="#recursos">Recursos</a><a href="#teste">Como testar</a><a class="nav-cta" href="https://groups.google.com/g/galeria-cloud-testadores" target="_blank" rel="noopener">Participar do teste <span aria-hidden="true">↗</span></a></nav>
+    <nav class="nav" aria-label="Navegação principal"><a href="#telas">Telas</a><a href="#teste">Como participar</a><a class="nav-cta" href="https://groups.google.com/g/galeria-cloud-testadores" target="_blank" rel="noopener">Participar do teste <span aria-hidden="true">↗</span></a></nav>
   </header>
   <main id="inicio">
     <section class="hero"><div class="shell hero-grid">
-      <div><div class="eyebrow"><i class="eyebrow-dot"></i>Teste fechado para Android</div><h1>Suas fotos e vídeos.<br><span>Uma galeria para explorar.</span></h1><p class="hero-copy">Uma experiência organizada para navegar pelas mídias do seu celular e do OneDrive, com fotos, vídeos, álbuns e pastas em um só lugar.</p><div class="hero-actions"><a class="button button-primary" href="https://groups.google.com/g/galeria-cloud-testadores" target="_blank" rel="noopener">Quero participar do teste <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="button button-secondary" href="https://play.google.com/apps/testing/br.com.gallerycloud" target="_blank" rel="noopener">Abrir no Google Play</a></div><p class="tiny-note">Entre no grupo de testadores primeiro. Depois, use o Google Play para instalar.</p></div>
+      <div><div class="eyebrow"><i class="eyebrow-dot"></i>Teste fechado para Android</div><h1>Suas fotos e vídeos.<br><span>Em um só lugar.</span></h1><p class="hero-copy">Acesse e organize as mídias do celular e do OneDrive em uma galeria simples de usar.</p><div class="hero-actions"><a class="button button-primary" href="https://groups.google.com/g/galeria-cloud-testadores" target="_blank" rel="noopener">Quero participar do teste <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="button button-secondary" href="https://play.google.com/apps/testing/br.com.gallerycloud" target="_blank" rel="noopener">Abrir no Google Play</a></div><p class="tiny-note">Entre no grupo para liberar a instalação pelo Google Play.</p></div>
       <div class="visual actual-gallery" aria-label="Capturas reais da Galeria Cloud">
         <div class="showcase-orbit"></div>
         <div class="device-frame device-main"><img src="assets/screenshots/fotos.jpg" alt="Tela Fotos da Galeria Cloud" fetchpriority="high"></div>
@@ -62,24 +80,21 @@
     </div></section>
     <div class="trust-strip"><div class="shell trust-inner"><span><i class="check">✓</i>Fotos e vídeos locais</span><span><i class="check">✓</i>Integração com OneDrive</span><span><i class="check">✓</i>Feito para Android</span></div></div>
     <section class="content screens-section" id="telas"><div class="shell">
-      <div class="section-head"><span class="kicker">Veja de perto</span><h2>Uma galeria feita para explorar.</h2><p>Estas são capturas reais do aplicativo enviadas à ficha da Galeria Cloud no Google Play.</p></div>
+      <div class="section-head"><span class="kicker">GALERIA CLOUD</span><h2>Veja as telas do app.</h2></div>
       <div class="screens-grid">
-        <article class="screen-card"><div class="screen-preview"><img src="assets/screenshots/fotos.jpg" alt="Galeria Cloud mostrando fotos em linha do tempo" loading="lazy"></div><div class="screen-copy"><h3>Fotos em linha do tempo</h3><p>Encontre suas mídias por data e navegue pela coleção.</p></div></article>
-        <article class="screen-card"><div class="screen-preview"><img src="assets/screenshots/albuns.png" alt="Tela de álbuns da Galeria Cloud" loading="lazy"></div><div class="screen-copy"><h3>Álbuns e pastas</h3><p>Organize álbuns e acesse pastas locais ou do OneDrive.</p></div></article>
-        <article class="screen-card"><div class="screen-preview"><img src="assets/screenshots/menu.jpg" alt="Menu da Galeria Cloud com conta OneDrive conectada" loading="lazy"></div><div class="screen-copy"><h3>Celular e OneDrive</h3><p>Gerencie a conexão e explore mídias das duas origens.</p></div></article>
-        <article class="screen-card"><div class="screen-preview"><img src="assets/screenshots/visualizador.png" alt="Visualizador de vídeo da Galeria Cloud" loading="lazy"></div><div class="screen-copy"><h3>Visualizador de mídia</h3><p>Veja fotos e vídeos em uma experiência integrada.</p></div></article>
+        <article class="screen-card"><div class="screen-preview"><img src="assets/screenshots/fotos.jpg" alt="Tela Fotos da Galeria Cloud" loading="lazy"></div><div class="screen-copy"><h3>Fotos</h3></div></article>
+        <article class="screen-card"><div class="screen-preview"><img src="assets/screenshots/albuns.png" alt="Tela Álbuns da Galeria Cloud" loading="lazy"></div><div class="screen-copy"><h3>Álbuns</h3></div></article>
+        <article class="screen-card"><div class="screen-preview"><img src="assets/screenshots/menu.jpg" alt="Menu da Galeria Cloud" loading="lazy"></div><div class="screen-copy"><h3>Celular e OneDrive</h3></div></article>
       </div>
-      <div class="feature-art"><img src="assets/feature-graphic.png" alt="Galeria Cloud — suas fotos e vídeos, OneDrive e Android" loading="lazy"></div>
     </div></section>
-    <section class="content" id="recursos"><div class="shell"><div class="section-head"><span class="kicker">Tudo mais fácil de encontrar</span><h2>Uma galeria que acompanha seu jeito de organizar.</h2><p>Navegue pelas mídias locais e do OneDrive com ferramentas práticas para visualizar e organizar sua coleção.</p></div><div class="feature-grid">
-      <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="4" width="17" height="16" rx="3" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="9" r="1.5" stroke="currentColor" stroke-width="1.5"/><path d="m5 17 5-5 3 3 2-2 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Fotos em linha do tempo</h3><p>Explore a coleção por datas e encontre rapidamente um momento específico.</p></article>
-      <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4l2 2h5A2.5 2.5 0 0 1 20 9.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-10Z" stroke="currentColor" stroke-width="1.7"/><path d="M4 10h16" stroke="currentColor" stroke-width="1.7"/></svg></div><h3>Álbuns e subálbuns</h3><p>Crie e organize pastas no OneDrive, reordene álbuns e mova mídias entre destinos.</p></article>
-      <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5"/></svg></div><h3>Visualização confortável</h3><p>Amplie fotos com gesto de pinça ou toque duas vezes. Navegue pelos vídeos e fotos em sequência.</p></article>
-      <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M7 18.5h10a4 4 0 0 0 .2-8A5.3 5.3 0 0 0 7 10a4.3 4.3 0 0 0 0 8.5Z" stroke="currentColor" stroke-width="1.7"/><path d="M12 12v6m-2.2-2.2L12 18l2.2-2.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Celular e OneDrive</h3><p>Veja pastas locais e arquivos do OneDrive, e mova itens entre eles quando quiser.</p></article>
-    </div></div></section>
-    <section class="content split" id="teste"><div class="shell split-grid"><div><span class="kicker">Faça parte do teste</span><h2>Ajude a melhorar a Galeria Cloud.</h2><p>O acesso ao teste fechado é feito pelo Google Play. São dois passos rápidos para entrar e instalar o app.</p><div class="plan-card"><strong>Baixe pela Google Play</strong><p>O aplicativo está em teste fechado. Depois de entrar no grupo e ativar sua participação, a página do Google Play libera a instalação.</p></div></div><div class="steps"><div class="step"><b class="step-num">1</b><div><strong>Entre no grupo de testadores</strong><span>Use seu e-mail Google para participar do grupo da Galeria Cloud.</span></div></div><div class="step"><b class="step-num">2</b><div><strong>Abra a página de teste no Google Play</strong><span>Com a mesma conta Google, toque para participar do teste fechado.</span></div></div><div class="step"><b class="step-num">3</b><div><strong>Instale e explore</strong><span>Teste fotos, álbuns, pastas locais e a conexão com o OneDrive.</span></div></div><div class="step"><b class="step-num">4</b><div><strong>Envie seu feedback</strong><span>Conte o que funcionou bem e o que podemos deixar mais simples.</span></div></div></div></div></section>
-    <section class="content"><div class="shell"><div class="section-head"><span class="kicker">Comece pelo que você precisa</span><h2>Conheça os planos.</h2><p>O acesso ao app e aos recursos depende da disponibilidade mostrada no Google Play.</p></div><div class="feature-grid" style="max-width:760px;margin:auto;grid-template-columns:repeat(2,1fr)"><article class="feature"><div class="feature-icon">◉</div><h3>Grátis</h3><p>Visualização e cache das 100 mídias mais recentes do OneDrive. A biblioteca continua na sua conta Microsoft.</p></article><article class="feature"><div class="feature-icon">✦</div><h3>Premium</h3><p>Desbloqueio por compra única. O preço atualizado é exibido pela Google Play antes da compra.</p></article></div></div></section>
-    <section class="content final-cta"><div class="shell"><span class="kicker">Galeria Cloud para Android</span><h2>Suas memórias merecem uma galeria simples de explorar.</h2><p>Participe do teste fechado e ajude a construir uma experiência melhor para suas fotos e vídeos.</p><a class="button" href="https://groups.google.com/g/galeria-cloud-testadores" target="_blank" rel="noopener">Participar do teste <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="https://play.google.com/apps/testing/br.com.gallerycloud" target="_blank" rel="noopener">Abrir Google Play</a></div></section>
+<section class="content test-clean" id="teste"><div class="shell">
+      <div class="section-head"><span class="kicker">TESTE FECHADO</span><h2>Participe em dois passos.</h2></div>
+      <div class="join-steps">
+        <div class="join-step"><span>01</span><strong>Entre no grupo de testadores</strong></div>
+        <div class="join-step"><span>02</span><strong>Abra o Google Play e instale</strong></div>
+      </div>
+      <div class="join-actions"><a class="button button-primary" href="https://groups.google.com/g/galeria-cloud-testadores" target="_blank" rel="noopener">Participar do teste <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="https://play.google.com/apps/testing/br.com.gallerycloud" target="_blank" rel="noopener">Google Play</a></div>
+    </div></section>
   </main>
   <footer class="footer"><div class="shell footer-inner"><a class="brand" href="#inicio"><span class="brand-mark"><img src="assets/app-icon.png" alt=""></span>Galeria Cloud</a><small>© 2026 Lucas Alberti</small><nav class="footer-links"><a href="privacidade.html">Privacidade</a><a href="https://groups.google.com/g/galeria-cloud-testadores" target="_blank" rel="noopener">Grupo de teste</a></nav></div></footer>
 </body>
