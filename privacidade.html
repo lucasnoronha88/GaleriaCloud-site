@@ -12,31 +12,49 @@
 <body>
   <header class="top"><div class="shell"><a class="brand" href="index.html">Galeria <b>Cloud</b></a></div></header>
   <main class="shell">
-    <h1>Política de Privacidade</h1><p class="meta">Galeria Cloud · Última atualização: 13 de novembro de 2026</p>
-    <p>Esta política explica como o aplicativo Galeria Cloud, desenvolvido por Lucas Alberti, trata informações ao exibir mídias locais e recursos integrados ao Microsoft OneDrive.</p>
-    <h2>Informações tratadas</h2>
-    <ul>
-      <li><strong>Conta Microsoft:</strong> a autenticação Microsoft permite o acesso autorizado ao OneDrive. Credenciais e tokens são tratados pelos componentes Microsoft e pelos mecanismos seguros do Android.</li>
-      <li><strong>Arquivos do OneDrive:</strong> o app consulta metadados de arquivos e pastas para listar, organizar e exibir a galeria. O conteúdo é acessado quando necessário para visualização ou para uma ação solicitada pelo usuário.</li>
-      <li><strong>Mídias locais:</strong> com a permissão concedida no Android, o app consulta fotos, vídeos, pastas e miniaturas. Uma mídia só é enviada ao OneDrive quando o usuário solicita a movimentação e confirma o destino.</li>
-      <li><strong>Cache:</strong> miniaturas e dados temporários podem ficar no dispositivo para agilizar a navegação. Não são enviados a um servidor próprio da Galeria Cloud.</li>
-      <li><strong>Premium:</strong> compras são processadas pelo Google Play. O app consulta o estado da compra para liberar ou restaurar os recursos correspondentes.</li>
-    </ul>
-    <h2>Uso e compartilhamento</h2>
-    <p>As informações são usadas para autenticar a conta, mostrar e organizar mídias, sincronizar listagens, transferir itens quando solicitado e verificar a compra Premium. O desenvolvedor não mantém serviço próprio para hospedar a biblioteca de fotos ou vídeos, não vende dados pessoais e não compartilha dados para publicidade comportamental.</p>
-    <p>Os serviços Microsoft e Google tratam dados de acordo com suas próprias políticas: <a href="https://privacy.microsoft.com/pt-br/privacystatement" target="_blank" rel="noopener noreferrer">Privacidade da Microsoft</a> e <a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a>.</p>
-    <h2>Permissões, retenção e exclusão</h2>
-    <p>O acesso ao OneDrive depende da autorização da conta Microsoft. O usuário pode desconectar a conta no app e revogar o consentimento nas configurações Microsoft. Cache e dados temporários ficam no dispositivo e podem ser removidos nas configurações do app ou do Android. Limpar o cache não apaga arquivos do OneDrive.</p>
-    <h2>Segurança</h2>
-    <p>O app utiliza os mecanismos de autenticação e autorização da Microsoft e os recursos de segurança do Android. Nenhum método eletrônico é totalmente infalível; mantenha o dispositivo protegido e não compartilhe suas credenciais.</p>
-    <h2>Crianças e adolescentes</h2>
-    <p>O aplicativo não é direcionado especificamente a crianças. O desenvolvedor não solicita intencionalmente dados pessoais de crianças por meio de um serviço próprio.</p>
-    <h2>Contato e direitos</h2>
-    <p>Para dúvidas ou solicitações de privacidade relacionadas ao aplicativo, use o canal de suporte informado na página oficial da Galeria Cloud no Google Play. Solicitações serão tratadas conforme a legislação aplicável, inclusive a LGPD.</p>
-    <h2>Alterações</h2>
-    <p>Esta política pode ser atualizada para refletir mudanças no aplicativo, nos serviços integrados ou na legislação. A versão vigente será publicada nesta página com a data de atualização.</p>
-    <p><a class="back" href="index.html">← Voltar para a Galeria Cloud</a></p>
-  </main>
+<h1>Política de Privacidade</h1><p class="meta">Galeria Cloud · Última atualização: 11 de dezembro de 2026</p>
+<p>Esta Política de Privacidade explica como o aplicativo <strong>Galeria Cloud</strong>, desenvolvido por <strong>Lucas Alberti</strong>, trata informações ao exibir mídias locais e ao integrar-se ao Microsoft OneDrive.</p>
+
+<h2>1. Autenticação e dados do OneDrive</h2>
+<p>O login é feito pela Microsoft Authentication Library (MSAL). O Aplicativo não recebe sua senha Microsoft. A autenticação pode disponibilizar nome de usuário e identificador da conta; o identificador é usado localmente para associar o inventário e as preferências à conta correspondente. Para os recursos de leitura e gerenciamento de arquivos, o Aplicativo solicita a permissão Microsoft <strong>Files.ReadWrite</strong>.</p>
+<p>Para listar e organizar a galeria, o Aplicativo consulta no Microsoft Graph informações de arquivos e pastas, como identificadores, nomes, tipos, tamanhos, datas, hierarquia de pastas, metadados de foto, miniaturas, contagens e informações de armazenamento do OneDrive. O conteúdo de fotos e vídeos é acessado quando necessário para visualização ou para uma ação iniciada por você. As solicitações são feitas em seu nome diretamente aos serviços Microsoft.</p>
+
+<h2>2. Mídias locais e transferências</h2>
+<p>Com as permissões concedidas no Android, o Aplicativo consulta fotos e vídeos disponíveis no dispositivo e seus metadados para exibir e organizar as pastas locais. Você pode negar ou revogar essas permissões nas configurações do Android.</p>
+<p>O Aplicativo não envia a biblioteca local automaticamente. Quando você seleciona mídias locais, escolhe uma pasta no OneDrive e inicia a movimentação, os arquivos selecionados são enviados à sua conta Microsoft por HTTPS. Após a confirmação do envio pelo OneDrive, o Android solicita autorização separada para excluir os originais locais. Se você cancelar essa autorização, os originais permanecem no aparelho.</p>
+<p>Quando você escolhe mover mídias do OneDrive para uma pasta local, o Aplicativo baixa os arquivos, verifica a cópia local e, em seguida, envia ao OneDrive a solicitação para mover os originais da nuvem para a Lixeira do OneDrive. Essa ação só ocorre como parte da operação de movimentação iniciada por você. As exclusões feitas pelos recursos do Aplicativo também são solicitadas ao OneDrive e seguem o comportamento de Lixeira do serviço.</p>
+
+<h2>3. Armazenamento local, inventário e cache</h2>
+<p>Para manter a galeria rápida e retomar operações, o Aplicativo guarda no espaço privado do dispositivo o inventário local do OneDrive (incluindo identificadores e metadados de arquivos e pastas), miniaturas, preferências de exibição e organização, estado de transferências e arquivos baixados temporariamente para visualização. O cache de miniaturas tem limite configurado de até 2 GB, sujeito ao uso e à limpeza de cache do Android.</p>
+<p>A opção “Limpar” em Cache local remove os arquivos baixados para visualização que são contabilizados nessa opção. Ela não apaga o inventário local, as miniaturas, as preferências nem os arquivos de compartilhamento. Desconectar a conta Microsoft encerra a sessão, mas não apaga arquivos do OneDrive nem remove automaticamente esses dados locais. Para removê-los, use a limpeza dos dados do Aplicativo ou desinstale-o nas configurações do Android; o sistema também pode remover arquivos de cache.</p>
+
+<h2>4. Compartilhamento</h2>
+<p>Quando você escolhe “Compartilhar”, o Android mostra os aplicativos disponíveis e você escolhe o destino. O Aplicativo fornece a mídia escolhida ao destino selecionado por meio do mecanismo de compartilhamento do Android e pode manter uma cópia temporária na área privada de cache. Cópias temporárias de compartilhamento com mais de sete dias são removidas quando a rotina de limpeza do compartilhamento é executada. O tratamento posterior da mídia depende do aplicativo ou serviço que você selecionou.</p>
+
+<h2>5. Sincronização em segundo plano</h2>
+<p>Depois que você inicia uma sincronização, transferência ou preparação de miniaturas, o processamento pode continuar com o Aplicativo em segundo plano. Enquanto houver trabalho ativo, o Android pode mostrar uma notificação de serviço. As consultas e transferências do OneDrive continuam sendo feitas diretamente entre o Aplicativo e os serviços Microsoft.</p>
+
+<h2>6. Compra Premium e serviços de terceiros</h2>
+<p>O desbloqueio Premium é uma compra única processada pelo Google Play. O Aplicativo consulta o produto e o estado da compra e utiliza o token recebido pelo BillingClient no dispositivo para confirmar a compra com o Google Play. O desenvolvedor não recebe os dados completos do meio de pagamento, e esta versão não envia tokens de compra a um servidor próprio.</p>
+<p>A Galeria Cloud não mantém servidor próprio para hospedar sua biblioteca de fotos e vídeos, não vende dados pessoais e não compartilha dados para publicidade comportamental. A autenticação e os arquivos do OneDrive dependem dos serviços Microsoft; as compras dependem do Google Play. Se você compartilhar uma mídia, o destino escolhido por você poderá tratá-la conforme suas próprias políticas. A Galeria Cloud não é afiliada nem endossada pela Microsoft.</p>
+<ul>
+<li><a href="https://privacy.microsoft.com/pt-br/privacystatement" target="_blank" rel="noopener noreferrer">Privacidade da Microsoft</a></li>
+<li><a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener noreferrer">Privacidade do Google</a></li>
+</ul>
+
+<h2>7. Segurança</h2>
+<p>O Aplicativo utiliza MSAL para autenticação, conexões HTTPS para os serviços remotos e armazenamento privado do Android para os dados locais descritos nesta política. Nenhum método de transmissão ou armazenamento eletrônico é totalmente isento de riscos. Mantenha seu dispositivo e sua conta Microsoft protegidos.</p>
+
+<h2>8. Crianças e público-alvo</h2>
+<p>O Aplicativo não é direcionado especificamente a crianças. O desenvolvedor não solicita intencionalmente dados pessoais de crianças por meio de um serviço próprio.</p>
+
+<h2>9. Direitos, solicitações e contato</h2>
+<p>Para dúvidas ou solicitações de privacidade relacionadas ao Aplicativo, entre em contato com Lucas Alberti pelo e-mail <a href="mailto:lucas_n88@hotmail.com">lucas_n88@hotmail.com</a>. Solicitações relacionadas aos arquivos mantidos na conta OneDrive também podem ser realizadas diretamente junto à Microsoft.</p>
+
+<h2>10. Alterações</h2>
+<p>Esta política poderá ser atualizada para refletir mudanças no Aplicativo, nos serviços integrados ou nas práticas de tratamento de dados. A data da última atualização será indicada no início do documento.</p>
+<p><a class="back" href="index.html">← Voltar para a Galeria Cloud</a></p>
+</main>
   <footer class="footer">Galeria Cloud · Lucas Alberti</footer>
 </body>
 </html>
